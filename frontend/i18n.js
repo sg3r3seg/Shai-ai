@@ -1,0 +1,36 @@
+window.STRINGS = {
+  he: {
+    tagline: 'העוזר האישי שלך', home: 'ראשי', chat: 'צ׳אט', settings: 'הגדרות', history: 'היסטוריית שיחות', newChat: '+ שיחה חדשה',
+    welcome: 'היי, אני AI SHAY. איך אפשר לעזור לך?', startVoice: '🎙 התחל שיחה קולית', endVoice: '⏹ סיים שיחה קולית', textChat: '💬 צ׳אט טקסט',
+    micIdle: 'המיקרופון כבוי', micListening: 'מקשיב…', micProcessing: 'מעבד את הדיבור…', micThinking: 'חושב…', micSpeaking: 'מדבר…',
+    heard: 'שמעתי:', send: 'שלח', clear: 'נקה שיחה', placeholder: 'כתוב הודעה…', play: '🔊 השמע', speaking: 'AI SHAY מדבר',
+    connections: 'חיבורים', keysHint: 'מפתחות ה-API ו-Voice ID מוגדרים רק במשתני סביבה בשרת, ולעולם לא בדפדפן.', accessCode: 'קוד גישה',
+    voiceSound: 'קול וצליל', speed: 'מהירות דיבור', volume: 'עוצמה', autoplay: 'השמעה אוטומטית של תשובות', assistant: 'העוזר',
+    language: 'שפה', personality: 'אופי והעדפות סגנון', export: 'ייצוא היסטוריה', deleteAll: 'מחק את כל ההיסטוריה', confirmDelete: 'למחוק? אי אפשר לשחזר.',
+    configured: 'מוגדר', missing: 'חסר', voiceId: 'Voice ID', empty: 'שיחה חדשה',
+    err: {
+      network: 'אין חיבור לשרת.', access_code: 'צריך קוד גישה (בהגדרות).', rate_limited: 'יותר מדי בקשות, נסה בעוד דקה.',
+      openai_not_configured: 'OpenAI לא מוגדר בשרת.', elevenlabs_not_configured: 'ElevenLabs לא מוגדר בשרת.',
+      openai_bad_key: 'מפתח OpenAI נדחה.', elevenlabs_bad_key: 'מפתח ElevenLabs נדחה.', openai_quota: 'נגמרה המכסה ב-OpenAI.', elevenlabs_quota: 'נגמרה המכסה ב-ElevenLabs.',
+      mic_denied: 'אין הרשאה למיקרופון. אפשר אותה בהגדרות הדפדפן.', mic_unsupported: 'הדפדפן לא תומך בהקלטה (נדרש HTTPS).',
+      no_speech: 'לא שמעתי כלום.', play_blocked: 'הדפדפן חסם השמעה. לחץ על "השמע".', generic: 'משהו השתבש. נסה שוב.',
+    },
+  },
+  en: {
+    tagline: 'Your Personal AI Assistant', home: 'Home', chat: 'Chat', settings: 'Settings', history: 'Conversation history', newChat: '+ New chat',
+    welcome: 'Hi, I\'m AI SHAY. How can I help you?', startVoice: '🎙 Start Voice Conversation', endVoice: '⏹ End Voice Conversation', textChat: '💬 Text Chat',
+    micIdle: 'Microphone off', micListening: 'Listening…', micProcessing: 'Processing speech…', micThinking: 'Thinking…', micSpeaking: 'Speaking…',
+    heard: 'I heard:', send: 'Send', clear: 'Clear', placeholder: 'Type a message…', play: '🔊 Play', speaking: 'AI SHAY is speaking',
+    connections: 'Connections', keysHint: 'API keys and the Voice ID are set only as server environment variables, never in the browser.', accessCode: 'Access code',
+    voiceSound: 'Voice and sound', speed: 'Speaking speed', volume: 'Volume', autoplay: 'Play replies automatically', assistant: 'Assistant',
+    language: 'Language', personality: 'Personality and style preferences', export: 'Export history', deleteAll: 'Delete all history', confirmDelete: 'Delete? This cannot be undone.',
+    configured: 'configured', missing: 'missing', voiceId: 'Voice ID', empty: 'New chat',
+    err: {
+      network: 'Cannot reach the server.', access_code: 'Access code required (see Settings).', rate_limited: 'Too many requests, try again in a minute.',
+      openai_not_configured: 'OpenAI is not configured on the server.', elevenlabs_not_configured: 'ElevenLabs is not configured on the server.',
+      openai_bad_key: 'OpenAI rejected the key.', elevenlabs_bad_key: 'ElevenLabs rejected the key.', openai_quota: 'OpenAI quota reached.', elevenlabs_quota: 'ElevenLabs quota reached.',
+      mic_denied: 'Microphone permission denied. Allow it in your browser settings.', mic_unsupported: 'This browser cannot record (HTTPS is required).',
+      no_speech: 'I did not hear anything.', play_blocked: 'The browser blocked playback. Press Play.', generic: 'Something went wrong. Try again.',
+    },
+  },
+};

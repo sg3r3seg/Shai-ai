@@ -1,0 +1,15 @@
+{
+  "name": "ai-shay",
+  "version": "1.0.0",
+  "description": "AI SHAY - Your Personal AI Assistant",
+  "private": true,
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "build": "node scripts/build.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=20.12" },
+  "dependencies": { "express": "^5.1.0" }
+}

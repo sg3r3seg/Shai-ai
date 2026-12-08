@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07070a">
+  <title>AI SHAY - Your Personal AI Assistant</title>
+  <link rel="icon" href="favicon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="logo"><span class="mark">◆</span><div><b dir="ltr">AI SHAY</b><small data-i18n="tagline"></small></div></div>
+    <nav>
+      <button data-view="home" data-i18n="home" class="active"></button>
+      <button data-view="chat" data-i18n="chat"></button>
+      <button data-view="settings" data-i18n="settings"></button>
+      <button id="langToggle" class="lang"></button>
+    </nav>
+  </header>
+
+  <div id="banner" role="alert" hidden></div>
+
+  <main>
+    <aside id="historyPanel">
+      <h2 data-i18n="history"></h2>
+      <button id="newChat" class="ghost" data-i18n="newChat"></button>
+      <ul id="historyList"></ul>
+    </aside>
+
+    <section id="stage">
+      <div class="view active" id="view-home">
+        <div class="avatar big"></div>
+        <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <h1 data-i18n="welcome"></h1>
+        <p class="mic-status" id="micStatus" aria-live="polite"></p>
+        <p id="heard" class="heard" aria-live="polite"></p>
+        <div class="actions">
+          <button id="voiceBtn" class="gold"></button>
+          <button class="ghost" data-view="chat" data-i18n="textChat"></button>
+        </div>
+      </div>
+
+      <div class="view" id="view-chat">
+        <div class="chat-head">
+          <div class="avatar small"></div>
+          <b dir="ltr">AI SHAY</b>
+          <button id="clearChat" class="ghost" data-i18n="clear"></button>
+        </div>
+        <ol id="messages" aria-live="polite"></ol>
+        <form id="composer">
+          <button type="button" id="micBtn" class="icon">🎤</button>
+          <textarea id="input" rows="1" maxlength="4000" dir="auto"></textarea>
+          <button class="gold" data-i18n="send"></button>
+        </form>
+      </div>
+
+      <div class="view" id="view-settings">
+        <h2 data-i18n="settings"></h2>
+        <fieldset>
+          <legend data-i18n="connections"></legend>
+          <ul id="statusList"></ul>
+          <p class="hint" data-i18n="keysHint"></p>
+          <label><span data-i18n="accessCode"></span><input id="accessCode" type="password" autocomplete="off"></label>
+        </fieldset>
+        <fieldset>
+          <legend data-i18n="voiceSound"></legend>
+          <label><span data-i18n="speed"></span> <output id="speedOut"></output><input id="speed" type="range" min="0.7" max="1.4" step="0.05"></label>
+          <label><span data-i18n="volume"></span><input id="volume" type="range" min="0" max="1" step="0.05"></label>
+          <label class="row"><input id="autoplay" type="checkbox"><span data-i18n="autoplay"></span></label>
+        </fieldset>
+        <fieldset>
+          <legend data-i18n="assistant"></legend>
+          <label><span data-i18n="language"></span><select id="language"><option value="he">עברית</option><option value="en">English</option></select></label>
+          <label><span data-i18n="personality"></span><textarea id="personality" rows="3" maxlength="1000" dir="auto"></textarea></label>
+        </fieldset>
+        <fieldset>
+          <legend data-i18n="history"></legend>
+          <button id="exportAll" class="ghost" data-i18n="export"></button>
+          <button id="deleteAll" class="ghost danger" data-i18n="deleteAll"></button>
+        </fieldset>
+      </div>
+    </section>
+  </main>
+
+  <div id="player" hidden>
+    <button id="playPause" class="icon">⏸</button>
+    <button id="stop" class="icon">⏹</button>
+    <span data-i18n="speaking"></span>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
